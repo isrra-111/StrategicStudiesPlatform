@@ -1,0 +1,14 @@
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Domain\bin\Debug\net8.0\StrategicStudiesPlatform.Domain.deps.json
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Domain\bin\Debug\net8.0\StrategicStudiesPlatform.Domain.runtimeconfig.json
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Domain\bin\Debug\net8.0\StrategicStudiesPlatform.Domain.dll
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Domain\bin\Debug\net8.0\StrategicStudiesPlatform.Domain.pdb
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Domain\obj\Debug\net8.0\StrategicStudiesPlatform.Domain.csproj.AssemblyReference.cache
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Domain\obj\Debug\net8.0\StrategicStudiesPlatform.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Domain\obj\Debug\net8.0\StrategicStudiesPlatform.Domain.AssemblyInfoInputs.cache
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Domain\obj\Debug\net8.0\StrategicStudiesPlatform.Domain.AssemblyInfo.cs
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Domain\obj\Debug\net8.0\StrategicStudiesPlatform.Domain.csproj.CoreCompileInputs.cache
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Domain\obj\Debug\net8.0\StrategicStudiesPlatform.Domain.dll
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Domain\obj\Debug\net8.0\refint\StrategicStudiesPlatform.Domain.dll
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Domain\obj\Debug\net8.0\StrategicStudiesPlatform.Domain.pdb
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Domain\obj\Debug\net8.0\StrategicStudiesPlatform.Domain.genruntimeconfig.cache
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Domain\obj\Debug\net8.0\ref\StrategicStudiesPlatform.Domain.dll

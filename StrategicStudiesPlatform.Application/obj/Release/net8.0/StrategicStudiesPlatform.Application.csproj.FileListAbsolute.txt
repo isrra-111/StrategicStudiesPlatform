@@ -1,0 +1,15 @@
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Application\bin\Release\net8.0\StrategicStudiesPlatform.Application.deps.json
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Application\bin\Release\net8.0\StrategicStudiesPlatform.Application.dll
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Application\bin\Release\net8.0\StrategicStudiesPlatform.Application.pdb
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Application\bin\Release\net8.0\StrategicStudiesPlatform.Domain.dll
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Application\bin\Release\net8.0\StrategicStudiesPlatform.Domain.pdb
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Application\obj\Release\net8.0\StrategicStudiesPlatform.Application.csproj.AssemblyReference.cache
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Application\obj\Release\net8.0\StrategicStudiesPlatform.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Application\obj\Release\net8.0\StrategicStudiesPlatform.Application.AssemblyInfoInputs.cache
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Application\obj\Release\net8.0\StrategicStudiesPlatform.Application.AssemblyInfo.cs
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Application\obj\Release\net8.0\StrategicStudiesPlatform.Application.csproj.CoreCompileInputs.cache
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Application\obj\Release\net8.0\Strategi.4ACEA846.Up2Date
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Application\obj\Release\net8.0\StrategicStudiesPlatform.Application.dll
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Application\obj\Release\net8.0\refint\StrategicStudiesPlatform.Application.dll
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Application\obj\Release\net8.0\StrategicStudiesPlatform.Application.pdb
+D:\StrategicStudiesPlatform\StrategicStudiesPlatform.Application\obj\Release\net8.0\ref\StrategicStudiesPlatform.Application.dll
